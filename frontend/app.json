@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "College Food App",
+    "slug": "college-food-app",
+    "scheme": "collegefood",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": ["**/*"],
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true }
+  }
+}

@@ -1,0 +1,12 @@
+# Node
+node_modules/
+*.log
+
+# Env
+.env
+backend/.env
+
+# Build
+backend/dist/
+.expo/
+web-build/
